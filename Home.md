@@ -1,6 +1,6 @@
 ## Topic
 JVM, Java, Kotlin, Spring Boot와 관련된 것이라면 어떤 주제든 OK.
-> spring-data-jpa, Spring-Boot-Data-Redis 등 spring과 관련된 것도 OK.
+> spring-data-jpa, spring-boot-data-redis 등 spring과 관련된 것도 OK.
 
 ## 약속
 * 서로 간의 존중이 기본!
